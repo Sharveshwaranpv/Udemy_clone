@@ -1,13 +1,16 @@
-.container{
-    margin: 0px 90px;
+.container {
+    margin: 0px 50px;
+    margin-bottom: 70px;
 }
 
 header {
     display: flex;
+    flex-direction: row;
+    justify-content: center;
     background-color: white;
     position: sticky;
-    top:0;
-    z-index:1;
+    top: 0;
+    z-index: 1;
     width: 100%;
 }
 
@@ -18,12 +21,9 @@ header {
     gap: 20px;
     margin-left: 30px;
 }
-.nav button{
-    align-content: end;
-}
 
 .nav input {
-    width: 600px;
+    width: 100%;
     height: 40px;
     border-radius: 20px;
     border-color: black;
@@ -41,10 +41,10 @@ header {
 .cart_btn {
     background-color: rgb(137, 60, 245);
     color: white;
-    width: 70px;
+    width: 130px;
     height: 40px;
     border-radius: 5px;
-    border-color: black 2px solid;
+    border: black 1px solid;
 }
 
 .log_btn:hover,
@@ -61,19 +61,19 @@ header {
 .terms {
     background-color: black;
     color: white;
-    width: 100%;
     border-radius: 10px;
     text-align: start;
     padding: 8px;
+    box-sizing: border-box;
 }
 
 .diss_btn {
+    display: flex;                /*/Ai /*/
+    margin: 0 auto;              /*/Ai /*/
     background-color: white;
     color: black;
     padding: 10px;
-    margin-left: 50%;
     font-family: Arial, Helvetica, sans-serif;
-    font-weight: 10000px;
     border-radius: 10px;
 }
 
@@ -93,7 +93,6 @@ header {
 .page {
     display: grid;
     grid-template-rows: 15px 1fr;
-    grid-area: category main;
     gap: 15px
 }
 
@@ -107,7 +106,9 @@ header {
     color: grey;
     text-decoration: none;
 }
-.link:hover, .categories a:hover{
+
+.link:hover,
+.categories a:hover {
     color: black;
 }
 
@@ -124,6 +125,24 @@ header {
     height: auto;
     border-radius: 10px;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.instructor {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px;
+}
+
+.instructor p {
+    font-size: x-small;
+    border: 0.3px gray solid;
+    padding: 4px;
+}
+
+.instructor h3 {
+    color: rgb(120, 18, 215);
 }
 
 .card:hover {
@@ -158,5 +177,78 @@ header {
     width: 100%;
     height: auto;
     background-color: black;
-    margin: 5px;
+    margin: 5px 0;
+}
+
+.footer {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 50px 90px;
+    font-size: small;
+}
+
+@media screen and (max-width: 780px) {
+    .banner {
+        position: static;
+        background-color: rgb(137, 60, 245);
+        color: white;
+    }
+
+    .header {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 7px;
+    }
+
+    .nav {
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        padding: 10px 10px;
+        margin: 0px;
+    }
+
+    .nav a {
+        color: white;
+    }
+
+    .nav button {
+        background-color: white;
+        color: black;
+        width: fit-content;
+        border: 0.5px white solid;
+    }
+
+    .nav button:hover {
+        background-color: rgb(138, 27, 228);
+        color: white;
+    }
+
+    .course {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .footer{
+        margin: 10px 10px;
+        font-size: small;
+    }
+}
+
+@media screen and (max-width:440px){
+    .banner {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+    }
+    .container{
+        margin:0px;
+    }
+    .course {
+        padding: 0 20px;
+        grid-template-columns:1fr;
+    }
+    .footer{
+        margin: 10px 10px;
+        font-size: small;
+    }
 }
